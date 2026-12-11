@@ -98,7 +98,7 @@ export default function ChatAssistant() {
             {
               role: "assistant",
               content:
-                "I apologize, but I couldn't generate a response right now. Please feel free to email Albaker directly at hsnalttr@gmail.com!",
+                "I apologize, but I couldn't generate a response right now. Please feel free to email Albaker directly at aali23@alastudents.org!",
             },
           ]);
         }

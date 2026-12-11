@@ -70,16 +70,6 @@ export const experienceData: ExperienceItem[] = [
     technologies: ["Next.js", "PHP", "MySQL", "AWS S3", "Python"],
   },
   {
-    id: "exp-alu",
-    company: "African Leadership University (ALU)",
-    role: "BSc Software Engineering",
-    type: "Degree",
-    period: "2026 – Present",
-    description:
-      "Studying Software Engineering in Kigali, Rwanda, alongside building HereX with fellow ALU students.",
-    technologies: ["Software Engineering", "Entrepreneurship"],
-  },
-  {
     id: "exp-ala",
     company: "African Leadership Academy",
     role: "Diploma in Entrepreneurial Leadership & Computer Science",

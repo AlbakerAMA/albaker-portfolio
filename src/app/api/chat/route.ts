@@ -16,7 +16,7 @@ Telegram: https://t.me/albaker
 Upwork: https://www.upwork.com/freelancers/~01b637996515a7ee4b
 
 Story & Background:
-Born in Aswan, Egypt, where internet connectivity was slow and education was rigid and memorization-heavy. Taught himself coding from whatever materials he could find. Now a Software Engineering student at African Leadership University (ALU) in Kigali, Rwanda, and founder & CEO of HereX Smart Campus Ltd (here-x.com), a campus platform for verified attendance, student success, events and campus access. Earned admission to the prestigious African Leadership Academy (ALA, 2023-2025) in Johannesburg, South Africa — a two-year Diploma program developing the next generation of African leaders, where he focused intensively on Entrepreneurial Leadership (EL) and Computer Science (CS).
+Born in Aswan, Egypt, where internet connectivity was slow and education was rigid and memorization-heavy. Taught himself coding from whatever materials he could find. Now based in Kigali, Rwanda, as founder & CEO of HereX Smart Campus Ltd (here-x.com), a campus platform for verified attendance, student success, events and campus access. Earned admission to the prestigious African Leadership Academy (ALA, 2023-2025) in Johannesburg, South Africa — a two-year Diploma program developing the next generation of African leaders, where he focused intensively on Entrepreneurial Leadership (EL) and Computer Science (CS).
 
 Mission & Vision:
 To turn frustration into innovation and make quality, personalized education not just a privilege, but an accessible right for anyone, anywhere through AI and high-performance software.
