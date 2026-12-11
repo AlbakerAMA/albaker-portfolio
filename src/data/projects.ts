@@ -85,7 +85,26 @@ export const projectsData: Project[] = [
       "Photography series with standalone views and a project dossier view",
       "Contact form with email delivery",
     ],
+    liveUrl: "https://manisecreates.vercel.app/",
     featured: false,
+  },
+  {
+    id: "sylli",
+    title: "Syilli",
+    subtitle: "AI Tutor for Cambridge A Level",
+    category: "ML",
+    year: "2026",
+    description:
+      "An AI study platform for Cambridge International A Level, starting with Computer Science (9618). It tutors from the syllabus, sets exam-style questions from past papers and marks answers against mark-scheme points, building on a model I made at ALA to predict past-paper question patterns.",
+    image: "/images/ML.jpg",
+    techStack: ["Next.js", "TypeScript", "Claude API", "BM25 Retrieval", "Spaced Repetition"],
+    features: [
+      "Knowledge graph of every 9618 syllabus topic and learning objective",
+      "Tutor grounded in the syllabus, past papers and mark schemes, with self-marking",
+      "Learner model with memory scheduling and a review queue",
+    ],
+    liveUrl: "https://sylli-neon.vercel.app/",
+    featured: true,
   },
   {
     id: "ziff-film-festival",
