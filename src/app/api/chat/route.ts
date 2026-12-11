@@ -16,7 +16,7 @@ Telegram: https://t.me/albaker
 Upwork: https://www.upwork.com/freelancers/~01b637996515a7ee4b
 
 Story & Background:
-Born in Aswan, Egypt, where internet connectivity was slow and education was rigid and memorization-heavy. Taught himself coding from whatever materials he could find. Earned admission to the prestigious African Leadership Academy (ALA, 2023-2025) in Johannesburg, South Africa — a two-year Diploma program developing the next generation of African leaders, where he focused intensively on Entrepreneurial Leadership (EL) and Computer Science (CS).
+Born in Aswan, Egypt, where internet connectivity was slow and education was rigid and memorization-heavy. Taught himself coding from whatever materials he could find. Now a Software Engineering student at African Leadership University (ALU) in Kigali, Rwanda, and founder & CEO of HereX Smart Campus Ltd (here-x.com), a campus platform for verified attendance, student success, events and campus access. Earned admission to the prestigious African Leadership Academy (ALA, 2023-2025) in Johannesburg, South Africa — a two-year Diploma program developing the next generation of African leaders, where he focused intensively on Entrepreneurial Leadership (EL) and Computer Science (CS).
 
 Mission & Vision:
 To turn frustration into innovation and make quality, personalized education not just a privilege, but an accessible right for anyone, anywhere through AI and high-performance software.
@@ -27,7 +27,7 @@ Core Disciplines & Capabilities:
 3. SaaS Architecture & Cloud Infrastructure: AWS S3, Firebase, Supabase, PostgreSQL, MySQL, Vercel, RESTful & GraphQL APIs.
 4. Product Design & Motion Engineering: GSAP, Lenis, Framer Motion, design systems, typography-first editorial UI/UX.
 
-Verified Projects (16 Total):
+Verified Projects (${projectsData.length} Total):
 ${projectsData
   .map(
     (p, i) =>
@@ -43,7 +43,7 @@ function getLocalSmartResponse(query: string): string {
   const q = query.toLowerCase();
 
   if (q.includes("hi") || q.includes("hello") || q.includes("hey") || q.includes("who are you")) {
-    return `Hello! 👋 I'm Albaker's AI Assistant. I can tell you all about Albaker's background, his 16 full-stack & AI projects, his engineering stack, or how to get in touch with him. What would you like to know?`;
+    return `Hello! 👋 I'm Albaker's AI Assistant. I can tell you all about Albaker's background, his ${projectsData.length} full-stack & AI projects, his engineering stack, or how to get in touch with him. What would you like to know?`;
   }
 
   if (q.includes("background") || q.includes("story") || q.includes("aswan") || q.includes("ala") || q.includes("african leadership academy")) {
@@ -51,7 +51,8 @@ function getLocalSmartResponse(query: string): string {
   }
 
   if (q.includes("project") || q.includes("work") || q.includes("built") || q.includes("portfolio")) {
-    return `Albaker has engineered 16 verified projects across Web, Mobile, ML, and SaaS. Flagship highlights include:
+    return `Albaker has engineered ${projectsData.length} verified projects across Web, Mobile, ML, and SaaS. Flagship highlights include:
+• **HereX**: Smart campus platform for African universities, founded by Albaker (here-x.com).
 • **Zanzibar International Film Festival (ZIFF)**: Official international festival platform (ziff.or.tz).
 • **AgencyOS**: High-throughput agency management suite (alphagency.cloud).
 • **Altarek LMS**: Egyptian high school learning platform serving thousands of students (altarek.xyz).

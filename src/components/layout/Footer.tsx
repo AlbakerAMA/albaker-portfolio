@@ -15,7 +15,7 @@ export default function Footer() {
   useEffect(() => {
     const updateClock = () => {
       const options: Intl.DateTimeFormatOptions = {
-        timeZone: personalData.timezone || "Africa/Cairo",
+        timeZone: personalData.timezone || "Africa/Kigali",
         hour: "2-digit",
         minute: "2-digit",
         second: "2-digit",
@@ -148,7 +148,7 @@ export default function Footer() {
                 <p className="text-sm font-mono text-white/90">
                   {localTime || "12:00:00 PM"}
                 </p>
-                <p className="text-xs text-thr">Aswan / Cairo</p>
+                <p className="text-xs text-thr">Kigali, Rwanda</p>
               </div>
 
               {/* Column 4: Edition */}

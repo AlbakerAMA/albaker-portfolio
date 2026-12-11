@@ -17,6 +17,24 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "herex",
+    title: "HereX",
+    subtitle: "Smart Campus Platform",
+    category: "SaaS",
+    year: "2026",
+    description:
+      "A mobile app and web portal that gives a university one reliable record of campus life: verified attendance, at-risk students, absence requests, events and campus entry. Built by ALU students and registered in Rwanda as HereX Smart Campus Ltd.",
+    image: "/images/mobile-app.jpg",
+    techStack: ["Flutter", "Next.js", "Supabase", "Canvas LTI 1.3", "Google Meet API"],
+    features: [
+      "Hard-to-fake check-in: location, Bluetooth presence or a code that changes every 30 seconds",
+      "Attendance flows to and from Canvas, with at-risk lists and office-hours booking",
+      "Gate Pass, absence requests and campus events in one app, with each university's data kept separate",
+    ],
+    liveUrl: "https://www.here-x.com/",
+    featured: true,
+  },
+  {
     id: "ziff-film-festival",
     title: "ZIFF Film Festival",
     subtitle: "Official Festival Portal",
@@ -75,9 +93,9 @@ export const projectsData: Project[] = [
     title: "FORMA AI Fitness",
     subtitle: "AI Personal Trainer Ecosystem",
     category: "Mobile",
-    year: "2024",
+    year: "2026",
     description:
-      "An intelligent AI-powered workout companion offering customized coaching algorithms, dynamic macro tracking, and physique scanning.",
+      "An AI fitness app I founded that generates workouts and nutrition plans, used by 500+ people, with customized coaching, macro tracking and physique scanning.",
     image: "/images/forma.png",
     techStack: ["Flutter", "Firebase", "AI Vision APIs", "REST Services"],
     features: [

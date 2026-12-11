@@ -14,7 +14,7 @@ export default function SlidingTicker() {
   const phrases2 = [
     "High-Performance Web Platforms",
     "Scalable Mobile & SaaS Products",
-    "Aswan to the Global Ecosystem",
+    "From Aswan to Kigali",
     "Engineering Beyond The Ordinary",
   ];
 

@@ -95,7 +95,7 @@ export default function AboutSection() {
             <ArrowDown className="w-4 h-4 text-thr animate-bounce" />
             <span>Scroll to Explore</span>
           </div>
-          <span>Aswan to Global Stage</span>
+          <span>Aswan to Kigali to Global Stage</span>
         </div>
 
         {/* Editorial Monochrome Portrait with Parallax */}
@@ -118,7 +118,7 @@ export default function AboutSection() {
           {/* Floating portrait badge */}
           <div className="absolute bottom-6 left-6 sm:bottom-10 sm:left-10 z-20">
             <span className="text-xs uppercase tracking-widest text-thr font-medium">
-              Aswan, Egypt
+              Kigali, Rwanda
             </span>
             <h3 className="text-xl sm:text-3xl font-righteous text-white mt-1">
               Albaker Ahmed

@@ -10,53 +10,83 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
-    id: "exp-1",
+    id: "exp-herex",
+    company: "HereX Smart Campus Ltd",
+    role: "Founder & CEO",
+    type: "Founder",
+    period: "2026 – Present",
+    description:
+      "Founded and lead HereX, a campus platform registered in Rwanda. Built the mobile app (iOS and Android) and web portal for verified attendance, Canvas integration, absence requests, events and campus access, and now working with Rwandan universities on evaluations.",
+    technologies: ["Flutter", "Next.js", "Supabase", "Canvas LTI 1.3", "Bluetooth"],
+  },
+  {
+    id: "exp-forma",
+    company: "FORMA",
+    role: "Founder & CEO",
+    type: "Founder",
+    period: "Mar 2026 – Present",
+    description:
+      "Founded and built FORMA, an AI fitness app that generates workouts and nutrition plans, with 500+ users on the App Store and Google Play, plus a web dashboard for coaches. Lead product, engineering and go-to-market.",
+    technologies: ["Flutter", "Firebase", "React", "Vite", "AI APIs"],
+  },
+  {
+    id: "exp-ziff",
+    company: "Zanzibar International Film Festival (ZIFF)",
+    role: "Tech Manager",
+    type: "Part-time",
+    period: "Apr 2026 – Present",
+    description:
+      "Manage tech operations for one of Africa's leading international film festivals, including the festival website, automation workflows and a visitor chatbot.",
+    technologies: ["PHP", "JavaScript", "n8n", "Chatbots"],
+  },
+  {
+    id: "exp-freelance",
     company: "Freelance & Consult",
     role: "Full Stack & Product Engineer",
     type: "Contract",
     period: "2024 – Present",
     description:
-      "Engineering end-to-end web and mobile applications for international brands, festivals, and educational platforms including the Zanzibar International Film Festival (ZIFF), Altarek LMS, and AgencyOS.",
+      "Building web and mobile applications for brands, festivals and education platforms, including Altarek LMS and AgencyOS.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PHP"],
   },
   {
-    id: "exp-2",
-    company: "FORMA Health Tech",
-    role: "Full Stack & Mobile Engineer",
-    type: "Part-time",
-    period: "2024 – Present",
-    description:
-      "Developed the cross-platform FORMA mobile application on iOS and Android alongside the web-based coach operations dashboard, integrating AI workout recommendations and real-time scheduling.",
-    technologies: ["Flutter", "Firebase", "React", "Vite", "REST APIs"],
-  },
-  {
-    id: "exp-3",
-    company: "SOLFA Africa",
-    role: "Lead Full Stack Engineer",
+    id: "exp-lajiktech",
+    company: "Lajiktech",
+    role: "Frontend Developer",
     type: "Contract",
-    period: "2023 – 2024",
+    period: "Nov 2025 – Apr 2026",
     description:
-      "Architected the organization's flagship web presence, built SOLFA Academy LMS for community education, and engineered SOLFA Vault — an encrypted S3-backed asset management repository.",
-    technologies: ["Next.js", "PHP", "MySQL", "AWS S3", "Tailwind CSS"],
+      "Built frontend features and reusable React UI components for Africa Learning Link (ALL).",
+    technologies: ["React", "Vite", "Tailwind CSS"],
   },
   {
-    id: "exp-4",
+    id: "exp-solfa",
+    company: "SOLFA Africa",
+    role: "Developer & Team Lead",
+    type: "Contract",
+    period: "Jul 2024 – Nov 2025",
+    description:
+      "Led a team of developers that delivered 4+ projects, including the SOLFA web platform, SOLFA Academy and SOLFA Vault, and designed and deployed a custom machine learning model.",
+    technologies: ["Next.js", "PHP", "MySQL", "AWS S3", "Python"],
+  },
+  {
+    id: "exp-alu",
+    company: "African Leadership University (ALU)",
+    role: "BSc Software Engineering",
+    type: "Degree",
+    period: "2026 – Present",
+    description:
+      "Studying Software Engineering in Kigali, Rwanda, alongside building HereX with fellow ALU students.",
+    technologies: ["Software Engineering", "Entrepreneurship"],
+  },
+  {
+    id: "exp-ala",
     company: "African Leadership Academy",
     role: "Diploma in Entrepreneurial Leadership & Computer Science",
     type: "Diploma",
     period: "2023 – 2025",
     description:
-      "Two-year pre-university diploma program developing next-generation African leaders, with intensive focus on Entrepreneurial Leadership (EL) and Computer Science (CS). Engineered digital platforms for student ventures, including the FootPrints e-commerce platform and peer learning software.",
-    technologies: ["Entrepreneurial Leadership (EL)", "Computer Science (CS)", "React", "Next.js", "TypeScript"],
-  },
-  {
-    id: "exp-5",
-    company: "Independent AI Lab",
-    role: "Machine Learning & Systems Builder",
-    type: "Open Source",
-    period: "2023 – Present",
-    description:
-      "Built experimental AI applications combining vector databases (Pinecone), semantic document querying via Google Workspace APIs, and computer vision body analysis algorithms.",
-    technologies: ["Python", "OpenAI / OpenRouter", "Pinecone", "Next.js"],
+      "Two-year pre-university diploma for young African leaders, with A Levels in Mathematics, Computer Science and Physics. Built the FootPrints store and app for a student venture and tutored peers in computer science.",
+    technologies: ["Entrepreneurial Leadership (EL)", "Computer Science (CS)", "Flutter", "React"],
   },
 ];

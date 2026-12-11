@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { personalData } from "@/data/personal";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -48,14 +49,14 @@ export default function ContactForm() {
         });
       } else {
         // Fallback to mailto link
-        window.location.href = `mailto:aali23@alastudents.org?subject=${encodeURIComponent(
+        window.location.href = `mailto:${personalData.email}?subject=${encodeURIComponent(
           formData.subject + " from " + formData.name
         )}&body=${encodeURIComponent(formData.message + "\n\nFrom: " + formData.name + " (" + formData.email + ")")}`;
         setStatus("success");
       }
     } catch {
       // Fallback to mailto link if offline or route not reached
-      window.location.href = `mailto:aali23@alastudents.org?subject=${encodeURIComponent(
+      window.location.href = `mailto:${personalData.email}?subject=${encodeURIComponent(
         formData.subject + " from " + formData.name
       )}&body=${encodeURIComponent(formData.message + "\n\nFrom: " + formData.name + " (" + formData.email + ")")}`;
       setStatus("success");
