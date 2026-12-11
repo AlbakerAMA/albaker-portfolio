@@ -68,6 +68,7 @@ export const projectsData: Project[] = [
       "Project pages with sign-up forms saved to the database and emailed to the sales team",
       "Full Arabic (right-to-left) and English versions with SEO metadata",
     ],
+    liveUrl: "https://global-holding-site.vercel.app/",
     featured: true,
   },
   {
