@@ -11,7 +11,7 @@ Email: ${personalData.email}
 Phone: ${personalData.phone}
 WhatsApp: ${personalData.whatsappUrl}
 GitHub: https://github.com/AlbakerAMA
-LinkedIn: https://linkedin.com/in/albaker
+LinkedIn: https://linkedin.com/in/albaker-ahmed
 Telegram: https://t.me/albaker
 Upwork: https://www.upwork.com/freelancers/~01b637996515a7ee4b
 
@@ -66,7 +66,7 @@ You can explore the full interactive showcase in the Work section!`;
     return `You can connect directly with Albaker:
 • **Email**: [${personalData.email}](mailto:${personalData.email})
 • **WhatsApp**: [${personalData.phone}](${personalData.whatsappUrl})
-• **LinkedIn**: [in/albaker](https://linkedin.com/in/albaker)
+• **LinkedIn**: [in/albaker-ahmed](https://linkedin.com/in/albaker-ahmed)
 • **GitHub**: [github.com/AlbakerAMA](https://github.com/AlbakerAMA)
 • **Upwork**: [Profile](https://www.upwork.com/freelancers/~01b637996515a7ee4b)
 Or simply leave a message in the direct contact form at the bottom of this page!`;

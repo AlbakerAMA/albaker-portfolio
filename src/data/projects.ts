@@ -24,7 +24,7 @@ export const projectsData: Project[] = [
     year: "2026",
     description:
       "The HereX student app for iOS and Android. Students check in to class with proof the university chooses, request excused absences, RSVP to events and enter campus with a Gate Pass, all from their own phone.",
-    image: "/images/mobile-app.jpg",
+    image: "/images/herex-mobile.jpg",
     techStack: ["Flutter", "Supabase", "Bluetooth", "Geolocation"],
     features: [
       "Hard-to-fake check-in: location, Bluetooth presence or a code that changes every 30 seconds",
@@ -43,7 +43,7 @@ export const projectsData: Project[] = [
     year: "2026",
     description:
       "The HereX web portal for facilitators, student success teams and administrators: one reliable record of attendance and campus life, connected to Canvas, with each university's data kept separate.",
-    image: "/images/web-app.jpg",
+    image: "/images/herex-web.jpg",
     techStack: ["Next.js", "TypeScript", "Supabase", "Canvas LTI 1.3", "Google Meet API"],
     features: [
       "Courses and rosters from Canvas, with attendance sent back to the gradebook",
@@ -79,7 +79,7 @@ export const projectsData: Project[] = [
     year: "2026",
     description:
       "A custom portfolio website for a visual media creator and filmmaker, rebuilt from an Adobe Portfolio site into a cinematic, fast Next.js experience for films, photography and video essays.",
-    image: "/images/web-app.jpg",
+    image: "/images/manise-creates.jpg",
     techStack: ["Next.js 16", "React 19", "TypeScript", "Lenis"],
     features: [
       "Cinematic intro sequence and screening room for films and video essays",
@@ -97,7 +97,7 @@ export const projectsData: Project[] = [
     year: "2026",
     description:
       "An AI study platform for Cambridge International A Level, starting with Computer Science (9618). It tutors from the syllabus, sets exam-style questions from past papers and marks answers against mark-scheme points, building on a model I made at ALA to predict past-paper question patterns.",
-    image: "/images/ML.jpg",
+    image: "/images/syilli.jpg",
     techStack: ["Next.js", "TypeScript", "Claude API", "BM25 Retrieval", "Spaced Repetition"],
     features: [
       "Knowledge graph of every 9618 syllabus topic and learning objective",

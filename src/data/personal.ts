@@ -62,8 +62,8 @@ export const personalData: PersonalInfo = {
   socials: [
     {
       label: "LinkedIn",
-      url: "https://linkedin.com/in/albaker",
-      handle: "in/albaker",
+      url: "https://linkedin.com/in/albaker-ahmed",
+      handle: "in/albaker-ahmed",
       iconName: "linkedin",
     },
     {
